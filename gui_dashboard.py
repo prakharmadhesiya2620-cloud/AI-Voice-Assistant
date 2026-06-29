@@ -5,12 +5,12 @@ import psutil
 ctk.set_appearance_mode("dark")
 ctk.set_default_color_theme("blue")
 
-class MarvinHUD(ctk.CTk):
+class DestinyHUD(ctk.CTk):
     def __init__(self):
         super().__init__()
         
         # Configure window settings for an integrated look
-        self.title("MARVIN INTERFACE")
+        self.title("DESTINY INTERFACE")
         self.geometry("950x550+200+100") # This places the window at a specific coordinate
         self.attributes("-alpha", 0.92)       # Sleek transparent aesthetic
         self.overrideredirect(False)           # Removes standard window borders
@@ -23,7 +23,7 @@ class MarvinHUD(ctk.CTk):
         # 1. Voice Status Box (Top-Left)
         self.hub_frame = ctk.CTkFrame(self, corner_radius=15, border_width=2, border_color="#00d2ff")
         self.hub_frame.grid(row=0, column=0, padx=15, pady=15, sticky="nsew")
-        self.hub_title = ctk.CTkLabel(self.hub_frame, text="⚡ MARVIN MAIN CORE", font=("Courier New", 22, "bold"), text_color="#00d2ff")
+        self.hub_title = ctk.CTkLabel(self.hub_frame, text="⚡ DESTINY MAIN CORE", font=("Courier New", 22, "bold"), text_color="#00d2ff")
         self.hub_title.pack(pady=20)
         self.status_text = ctk.CTkLabel(self.hub_frame, text="STATUS: DORMANT", font=("Consolas", 16), text_color="#aaaaaa")
         self.status_text.pack(expand=True)

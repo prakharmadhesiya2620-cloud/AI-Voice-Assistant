@@ -14,7 +14,7 @@ state_lock = threading.Lock()
 def speak(text, hud_instance=None):
     """Converts text to speech by safely instantiating a localized COM runtime."""
     if hud_instance:
-        hud_instance.after(0, lambda: hud_instance.update_log(f"Echo: {text}"))
+        hud_instance.after(0, lambda: hud_instance.update_log(f"Destiny: {text}"))
         
     # Crucial Fix: Initialize the TTS driver INSIDE the thread context executing the function
     try:
@@ -82,7 +82,7 @@ def process_ai_request(hud_instance):
             messages=[
                 {
                     'role': 'system',
-                    'content': 'You are MARVIN, a sophisticated, witty, and highly capable local AI assistant. Respond concisely in 1 or 2 sentences.'
+                    'content': 'You are DESTINY, a sophisticated, witty, and highly capable local AI assistant. Respond concisely in 1 or 2 sentences.'
                 },
                 {
                     'role': 'user',
