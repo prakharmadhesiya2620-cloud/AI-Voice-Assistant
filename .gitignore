@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Large Wake Word Models (Keep repository lightweight)
+*.onnx
+
+# Venv or temporary local assets
+venv/
+.env
+response.mp3
